@@ -19,3 +19,6 @@ To set up the project environment locally, we utilize Docker, a platform that en
 ## Accessing the Project
 - **API**: The API service can be accessed at [localhost:8080](http://localhost:8080/).
 - **Frontend**: The frontend of the project is available at [localhost:8000](http://localhost:8000/).
+
+## Running the CLI
+To execute commands, you have to use the following prefix: `docker exec -it smoelenboek-backend sh -c "<command>"`. Then you execute the command in the docker container instead of your host machine.
